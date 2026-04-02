@@ -77,5 +77,7 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/demo_15_wmma_matmul.dir/DependInfo.cmake"
   "CMakeFiles/demo_16_stream_overlap.dir/DependInfo.cmake"
   "CMakeFiles/demo_17_texture_memory.dir/DependInfo.cmake"
+  "CMakeFiles/demo_18_wmma_fusion.dir/DependInfo.cmake"
+  "CMakeFiles/demo_19_tiled_wmma.dir/DependInfo.cmake"
   "CMakeFiles/cuda_demo.dir/DependInfo.cmake"
   )

@@ -45,9 +45,15 @@ __global__ void kernel_fma_matmul(const float* A, const float* B, float* C, int 
 // ═════════════════════════════════════════════════════════════════════════════
 __global__ void kernel_wmma_matmul(const __half* A, const __half* B, float* C, int N) {
     // Each warp processes a 16x16 tile of the output matrix C.
-    // The grid should be divided by 16 in both dimensions.
-    int warp_row = (blockIdx.y * blockDim.y + threadIdx.y) / 32;
-    int warp_col = (blockIdx.x * blockDim.x + threadIdx.x);
+    // We map blockIdx.x directly to the column of the tile, and 
+    // blockIdx.y/threadIdx.y to the row of the tile.
+    int tile_row = blockIdx.y * blockDim.y + threadIdx.y;
+    int tile_col = blockIdx.x;
+
+    int c_row = tile_row * WMMA_M;
+    int c_col = tile_col * WMMA_N;
+
+    if (c_row >= N || c_col >= N) return;
 
     // Declare WMMA fragments (hardware-mapped registers)
     wmma::fragment<wmma::matrix_a, WMMA_M, WMMA_N, WMMA_K, __half, wmma::row_major> a_frag;
@@ -59,27 +65,16 @@ __global__ void kernel_wmma_matmul(const __half* A, const __half* B, float* C, i
 
     // Loop over the K-dimension in steps of 16
     for (int i = 0; i < N; i += WMMA_K) {
-        int a_row = warp_row * WMMA_M;
-        int a_col = i;
-        int b_row = i;
-        int b_col = warp_col * WMMA_N;
+        // Load tiles from global memory into fragments
+        wmma::load_matrix_sync(a_frag, A + (c_row * N + i), N);
+        wmma::load_matrix_sync(b_frag, B + (i * N + c_col), N);
 
-        if (a_row < N && a_col < N && b_row < N && b_col < N) {
-            // Load tiles from global memory into fragments
-            wmma::load_matrix_sync(a_frag, A + (a_row * N + a_col), N);
-            wmma::load_matrix_sync(b_frag, B + (b_row * N + b_col), N);
-
-            // TENSOR CORE INSTRUCTION: Perform the 16x16x16 MMA
-            wmma::mma_sync(c_frag, a_frag, b_frag, c_frag);
-        }
+        // TENSOR CORE INSTRUCTION: Perform the 16x16x16 MMA
+        wmma::mma_sync(c_frag, a_frag, b_frag, c_frag);
     }
 
     // Store the final 16x16 result fragment back to global memory
-    int c_row = warp_row * WMMA_M;
-    int c_col = warp_col * WMMA_N;
-    if (c_row < N && c_col < N) {
-        wmma::store_matrix_sync(C + (c_row * N + c_col), c_frag, N, wmma::mem_row_major);
-    }
+    wmma::store_matrix_sync(C + (c_row * N + c_col), c_frag, N, wmma::mem_row_major);
 }
 
 void run_demo_15_wmma_matmul() {
@@ -109,9 +104,9 @@ void run_demo_15_wmma_matmul() {
 
     // 2. "AFTER": FP16/FP32 WMMA Tensor Core MatMul
     // For WMMA, the block size must be a multiple of the warp size (32).
-    // Each warp handles a 16x16 tile.
-    dim3 block_wmma(32, 4); // 4 warps per block
-    dim3 grid_wmma((N + WMMA_N - 1) / WMMA_N, (N + (WMMA_M * 4) - 1) / (WMMA_M * 4));
+    // blockDim.x = 32 (1 warp wide). blockDim.y = 4 (4 warps high).
+    dim3 block_wmma(32, 4); 
+    dim3 grid_wmma((N + 15) / 16, (N + 63) / 64);
     
     time_kernel("AFTER:  Custom WMMA Tensor Core Kernel", [&]() {
         kernel_wmma_matmul<<<grid_wmma, block_wmma>>>(d_A_f16, d_B_f16, d_C_f32, N);

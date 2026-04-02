@@ -338,6 +338,32 @@ demo_17_texture_memory/fast:
 .PHONY : demo_17_texture_memory/fast
 
 #=============================================================================
+# Target rules for targets named demo_18_wmma_fusion
+
+# Build rule for target.
+demo_18_wmma_fusion: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_18_wmma_fusion
+.PHONY : demo_18_wmma_fusion
+
+# fast build rule for target.
+demo_18_wmma_fusion/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_18_wmma_fusion.dir/build.make CMakeFiles/demo_18_wmma_fusion.dir/build
+.PHONY : demo_18_wmma_fusion/fast
+
+#=============================================================================
+# Target rules for targets named demo_19_tiled_wmma
+
+# Build rule for target.
+demo_19_tiled_wmma: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_19_tiled_wmma
+.PHONY : demo_19_tiled_wmma
+
+# fast build rule for target.
+demo_19_tiled_wmma/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_19_tiled_wmma.dir/build.make CMakeFiles/demo_19_tiled_wmma.dir/build
+.PHONY : demo_19_tiled_wmma/fast
+
+#=============================================================================
 # Target rules for targets named cuda_demo
 
 # Build rule for target.
@@ -758,6 +784,54 @@ src/17_texture_memory.cu.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_17_texture_memory.dir/build.make CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.s
 .PHONY : src/17_texture_memory.cu.s
 
+src/18_wmma_fusion.o: src/18_wmma_fusion.cu.o
+.PHONY : src/18_wmma_fusion.o
+
+# target to build an object file
+src/18_wmma_fusion.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_18_wmma_fusion.dir/build.make CMakeFiles/demo_18_wmma_fusion.dir/src/18_wmma_fusion.cu.o
+.PHONY : src/18_wmma_fusion.cu.o
+
+src/18_wmma_fusion.i: src/18_wmma_fusion.cu.i
+.PHONY : src/18_wmma_fusion.i
+
+# target to preprocess a source file
+src/18_wmma_fusion.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_18_wmma_fusion.dir/build.make CMakeFiles/demo_18_wmma_fusion.dir/src/18_wmma_fusion.cu.i
+.PHONY : src/18_wmma_fusion.cu.i
+
+src/18_wmma_fusion.s: src/18_wmma_fusion.cu.s
+.PHONY : src/18_wmma_fusion.s
+
+# target to generate assembly for a file
+src/18_wmma_fusion.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_18_wmma_fusion.dir/build.make CMakeFiles/demo_18_wmma_fusion.dir/src/18_wmma_fusion.cu.s
+.PHONY : src/18_wmma_fusion.cu.s
+
+src/19_tiled_wmma.o: src/19_tiled_wmma.cu.o
+.PHONY : src/19_tiled_wmma.o
+
+# target to build an object file
+src/19_tiled_wmma.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_19_tiled_wmma.dir/build.make CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.o
+.PHONY : src/19_tiled_wmma.cu.o
+
+src/19_tiled_wmma.i: src/19_tiled_wmma.cu.i
+.PHONY : src/19_tiled_wmma.i
+
+# target to preprocess a source file
+src/19_tiled_wmma.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_19_tiled_wmma.dir/build.make CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.i
+.PHONY : src/19_tiled_wmma.cu.i
+
+src/19_tiled_wmma.s: src/19_tiled_wmma.cu.s
+.PHONY : src/19_tiled_wmma.s
+
+# target to generate assembly for a file
+src/19_tiled_wmma.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_19_tiled_wmma.dir/build.make CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.s
+.PHONY : src/19_tiled_wmma.cu.s
+
 src/main.o: src/main.cu.o
 .PHONY : src/main.o
 
@@ -808,6 +882,8 @@ help:
 	@echo "... demo_15_wmma_matmul"
 	@echo "... demo_16_stream_overlap"
 	@echo "... demo_17_texture_memory"
+	@echo "... demo_18_wmma_fusion"
+	@echo "... demo_19_tiled_wmma"
 	@echo "... src/01_device_properties.o"
 	@echo "... src/01_device_properties.i"
 	@echo "... src/01_device_properties.s"
@@ -859,6 +935,12 @@ help:
 	@echo "... src/17_texture_memory.o"
 	@echo "... src/17_texture_memory.i"
 	@echo "... src/17_texture_memory.s"
+	@echo "... src/18_wmma_fusion.o"
+	@echo "... src/18_wmma_fusion.i"
+	@echo "... src/18_wmma_fusion.s"
+	@echo "... src/19_tiled_wmma.o"
+	@echo "... src/19_tiled_wmma.i"
+	@echo "... src/19_tiled_wmma.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
