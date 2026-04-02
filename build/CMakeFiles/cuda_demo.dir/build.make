@@ -102,7 +102,10 @@ cuda_demo_EXTERNAL_OBJECTS = \
 "/home/dan/cuda/build/CMakeFiles/demo_07_batched_inference.dir/src/07_batched_inference.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_08_fused_ops.dir/src/08_fused_ops.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_09_int8_fp8.dir/src/09_int8_fp8.cu.o" \
-"/home/dan/cuda/build/CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.o"
+"/home/dan/cuda/build/CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o"
 
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/cuda_demo.dir/src/main.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_01_device_properties.dir/src/01_device_properties.cu.o
@@ -115,8 +118,10 @@ CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_07_batched_inferen
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_08_fused_ops.dir/src/08_fused_ops.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_09_int8_fp8.dir/src/09_int8_fp8.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.o
+CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.o
+CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.o
+CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/cuda_demo.dir/build.make
-CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/cuda_demo.dir/compiler_depend.ts
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: /opt/cuda/lib/libcudart.so
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: /opt/cuda/lib/libcublas.so
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: /opt/cuda/lib/libcublasLt.so
@@ -147,7 +152,10 @@ cuda_demo_EXTERNAL_OBJECTS = \
 "/home/dan/cuda/build/CMakeFiles/demo_07_batched_inference.dir/src/07_batched_inference.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_08_fused_ops.dir/src/08_fused_ops.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_09_int8_fp8.dir/src/09_int8_fp8.cu.o" \
-"/home/dan/cuda/build/CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.o"
+"/home/dan/cuda/build/CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o"
 
 cuda_demo: CMakeFiles/cuda_demo.dir/src/main.cu.o
 cuda_demo: CMakeFiles/demo_01_device_properties.dir/src/01_device_properties.cu.o
@@ -160,8 +168,10 @@ cuda_demo: CMakeFiles/demo_07_batched_inference.dir/src/07_batched_inference.cu.
 cuda_demo: CMakeFiles/demo_08_fused_ops.dir/src/08_fused_ops.cu.o
 cuda_demo: CMakeFiles/demo_09_int8_fp8.dir/src/09_int8_fp8.cu.o
 cuda_demo: CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.o
+cuda_demo: CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.o
+cuda_demo: CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.o
+cuda_demo: CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o
 cuda_demo: CMakeFiles/cuda_demo.dir/build.make
-cuda_demo: CMakeFiles/cuda_demo.dir/compiler_depend.ts
 cuda_demo: /opt/cuda/lib/libcudart.so
 cuda_demo: /opt/cuda/lib/libcublas.so
 cuda_demo: /opt/cuda/lib/libcublasLt.so

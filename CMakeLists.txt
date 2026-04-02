@@ -59,7 +59,10 @@ foreach(demo 01_device_properties
              07_batched_inference
              08_fused_ops
              09_int8_fp8
-             10_dimension_penalty)
+             10_dimension_penalty
+             11_async_copy
+             12_warp_match
+             13_l2_persistence)
     add_library(demo_${demo} OBJECT src/${demo}.cu)
     target_include_directories(demo_${demo} PUBLIC ${CMAKE_SOURCE_DIR}/include)
     set_target_properties(demo_${demo} PROPERTIES
@@ -79,6 +82,9 @@ add_executable(cuda_demo
     $<TARGET_OBJECTS:demo_08_fused_ops>
     $<TARGET_OBJECTS:demo_09_int8_fp8>
     $<TARGET_OBJECTS:demo_10_dimension_penalty>
+    $<TARGET_OBJECTS:demo_11_async_copy>
+    $<TARGET_OBJECTS:demo_12_warp_match>
+    $<TARGET_OBJECTS:demo_13_l2_persistence>
 )
 
 target_include_directories(cuda_demo PRIVATE ${CMAKE_SOURCE_DIR}/include)

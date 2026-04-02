@@ -32,6 +32,9 @@ void run_demo_07_batched_inference();
 void run_demo_08_fused_ops();
 void run_demo_09_int8_fp8();
 void run_demo_10_dimension_penalty();
+void run_demo_11_async_copy();
+void run_demo_12_warp_match();
+void run_demo_13_l2_persistence();
 
 int main() {
     // ── Select GPU 0 and print a quick identity banner ────────────────────
@@ -61,6 +64,20 @@ int main() {
     run_demo_08_fused_ops();
     run_demo_09_int8_fp8();
     run_demo_10_dimension_penalty();
+    run_demo_11_async_copy();
+    run_demo_12_warp_match();
+    run_demo_13_l2_persistence();
+
+    // ── Architectural Survey (Hopper/Blackwell Only) ──────────────────────
+    print_banner("Architectural Survey: Hopper & Blackwell Hardware Primitives");
+    std::printf("  These features require sm_90 (Hopper H100) or sm_100 (Blackwell):\n\n");
+    std::printf("  1. Distributed Shared Memory (DSMEM)\n");
+    std::printf("     Allows blocks in a cluster to directly read/write each other's\n");
+    std::printf("     shared memory via high-speed hardware fabric. No VRAM required.\n\n");
+    std::printf("  2. Tensor Memory Accelerator (TMA)\n");
+    std::printf("     A dedicated hardware unit for moving multidimensional data tiles\n");
+    std::printf("     asynchronously between VRAM and Shared Memory. Handles boundary\n");
+    std::printf("     checks and zero-padding in hardware.\n\n");
 
     // ── Clean shutdown ────────────────────────────────────────────────────
     // cudaDeviceReset() tears down the CUDA context: frees all device

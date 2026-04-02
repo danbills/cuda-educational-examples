@@ -8,6 +8,9 @@
 /home/dan/cuda/build/CMakeFiles/demo_08_fused_ops.dir
 /home/dan/cuda/build/CMakeFiles/demo_09_int8_fp8.dir
 /home/dan/cuda/build/CMakeFiles/demo_10_dimension_penalty.dir
+/home/dan/cuda/build/CMakeFiles/demo_11_async_copy.dir
+/home/dan/cuda/build/CMakeFiles/demo_12_warp_match.dir
+/home/dan/cuda/build/CMakeFiles/demo_13_l2_persistence.dir
 /home/dan/cuda/build/CMakeFiles/cuda_demo.dir
 /home/dan/cuda/build/CMakeFiles/edit_cache.dir
 /home/dan/cuda/build/CMakeFiles/rebuild_cache.dir

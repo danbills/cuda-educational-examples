@@ -9,7 +9,6 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/dan/cuda/src/main.cu" "CMakeFiles/cuda_demo.dir/src/main.cu.o" "gcc" "CMakeFiles/cuda_demo.dir/src/main.cu.o.d"
-  "" "cuda_demo" "gcc" "CMakeFiles/cuda_demo.dir/link.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

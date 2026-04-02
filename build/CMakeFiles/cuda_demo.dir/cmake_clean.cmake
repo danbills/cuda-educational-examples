@@ -1,5 +1,4 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/cuda_demo.dir/link.d"
   "CMakeFiles/cuda_demo.dir/cmake_device_link.o"
   "CMakeFiles/cuda_demo.dir/src/main.cu.o"
   "CMakeFiles/cuda_demo.dir/src/main.cu.o.d"

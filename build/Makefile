@@ -247,6 +247,45 @@ demo_10_dimension_penalty/fast:
 .PHONY : demo_10_dimension_penalty/fast
 
 #=============================================================================
+# Target rules for targets named demo_11_async_copy
+
+# Build rule for target.
+demo_11_async_copy: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_11_async_copy
+.PHONY : demo_11_async_copy
+
+# fast build rule for target.
+demo_11_async_copy/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_11_async_copy.dir/build.make CMakeFiles/demo_11_async_copy.dir/build
+.PHONY : demo_11_async_copy/fast
+
+#=============================================================================
+# Target rules for targets named demo_12_warp_match
+
+# Build rule for target.
+demo_12_warp_match: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_12_warp_match
+.PHONY : demo_12_warp_match
+
+# fast build rule for target.
+demo_12_warp_match/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_12_warp_match.dir/build.make CMakeFiles/demo_12_warp_match.dir/build
+.PHONY : demo_12_warp_match/fast
+
+#=============================================================================
+# Target rules for targets named demo_13_l2_persistence
+
+# Build rule for target.
+demo_13_l2_persistence: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_13_l2_persistence
+.PHONY : demo_13_l2_persistence
+
+# fast build rule for target.
+demo_13_l2_persistence/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_13_l2_persistence.dir/build.make CMakeFiles/demo_13_l2_persistence.dir/build
+.PHONY : demo_13_l2_persistence/fast
+
+#=============================================================================
 # Target rules for targets named cuda_demo
 
 # Build rule for target.
@@ -499,6 +538,78 @@ src/10_dimension_penalty.cu.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_10_dimension_penalty.dir/build.make CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.s
 .PHONY : src/10_dimension_penalty.cu.s
 
+src/11_async_copy.o: src/11_async_copy.cu.o
+.PHONY : src/11_async_copy.o
+
+# target to build an object file
+src/11_async_copy.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_11_async_copy.dir/build.make CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.o
+.PHONY : src/11_async_copy.cu.o
+
+src/11_async_copy.i: src/11_async_copy.cu.i
+.PHONY : src/11_async_copy.i
+
+# target to preprocess a source file
+src/11_async_copy.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_11_async_copy.dir/build.make CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.i
+.PHONY : src/11_async_copy.cu.i
+
+src/11_async_copy.s: src/11_async_copy.cu.s
+.PHONY : src/11_async_copy.s
+
+# target to generate assembly for a file
+src/11_async_copy.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_11_async_copy.dir/build.make CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.s
+.PHONY : src/11_async_copy.cu.s
+
+src/12_warp_match.o: src/12_warp_match.cu.o
+.PHONY : src/12_warp_match.o
+
+# target to build an object file
+src/12_warp_match.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_12_warp_match.dir/build.make CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.o
+.PHONY : src/12_warp_match.cu.o
+
+src/12_warp_match.i: src/12_warp_match.cu.i
+.PHONY : src/12_warp_match.i
+
+# target to preprocess a source file
+src/12_warp_match.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_12_warp_match.dir/build.make CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.i
+.PHONY : src/12_warp_match.cu.i
+
+src/12_warp_match.s: src/12_warp_match.cu.s
+.PHONY : src/12_warp_match.s
+
+# target to generate assembly for a file
+src/12_warp_match.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_12_warp_match.dir/build.make CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.s
+.PHONY : src/12_warp_match.cu.s
+
+src/13_l2_persistence.o: src/13_l2_persistence.cu.o
+.PHONY : src/13_l2_persistence.o
+
+# target to build an object file
+src/13_l2_persistence.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_13_l2_persistence.dir/build.make CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o
+.PHONY : src/13_l2_persistence.cu.o
+
+src/13_l2_persistence.i: src/13_l2_persistence.cu.i
+.PHONY : src/13_l2_persistence.i
+
+# target to preprocess a source file
+src/13_l2_persistence.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_13_l2_persistence.dir/build.make CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.i
+.PHONY : src/13_l2_persistence.cu.i
+
+src/13_l2_persistence.s: src/13_l2_persistence.cu.s
+.PHONY : src/13_l2_persistence.s
+
+# target to generate assembly for a file
+src/13_l2_persistence.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_13_l2_persistence.dir/build.make CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.s
+.PHONY : src/13_l2_persistence.cu.s
+
 src/main.o: src/main.cu.o
 .PHONY : src/main.o
 
@@ -542,6 +653,9 @@ help:
 	@echo "... demo_08_fused_ops"
 	@echo "... demo_09_int8_fp8"
 	@echo "... demo_10_dimension_penalty"
+	@echo "... demo_11_async_copy"
+	@echo "... demo_12_warp_match"
+	@echo "... demo_13_l2_persistence"
 	@echo "... src/01_device_properties.o"
 	@echo "... src/01_device_properties.i"
 	@echo "... src/01_device_properties.s"
@@ -572,6 +686,15 @@ help:
 	@echo "... src/10_dimension_penalty.o"
 	@echo "... src/10_dimension_penalty.i"
 	@echo "... src/10_dimension_penalty.s"
+	@echo "... src/11_async_copy.o"
+	@echo "... src/11_async_copy.i"
+	@echo "... src/11_async_copy.s"
+	@echo "... src/12_warp_match.o"
+	@echo "... src/12_warp_match.i"
+	@echo "... src/12_warp_match.s"
+	@echo "... src/13_l2_persistence.o"
+	@echo "... src/13_l2_persistence.i"
+	@echo "... src/13_l2_persistence.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
