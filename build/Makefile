@@ -286,6 +286,58 @@ demo_13_l2_persistence/fast:
 .PHONY : demo_13_l2_persistence/fast
 
 #=============================================================================
+# Target rules for targets named demo_14_cuda_graphs
+
+# Build rule for target.
+demo_14_cuda_graphs: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_14_cuda_graphs
+.PHONY : demo_14_cuda_graphs
+
+# fast build rule for target.
+demo_14_cuda_graphs/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_14_cuda_graphs.dir/build.make CMakeFiles/demo_14_cuda_graphs.dir/build
+.PHONY : demo_14_cuda_graphs/fast
+
+#=============================================================================
+# Target rules for targets named demo_15_wmma_matmul
+
+# Build rule for target.
+demo_15_wmma_matmul: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_15_wmma_matmul
+.PHONY : demo_15_wmma_matmul
+
+# fast build rule for target.
+demo_15_wmma_matmul/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_15_wmma_matmul.dir/build.make CMakeFiles/demo_15_wmma_matmul.dir/build
+.PHONY : demo_15_wmma_matmul/fast
+
+#=============================================================================
+# Target rules for targets named demo_16_stream_overlap
+
+# Build rule for target.
+demo_16_stream_overlap: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_16_stream_overlap
+.PHONY : demo_16_stream_overlap
+
+# fast build rule for target.
+demo_16_stream_overlap/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_16_stream_overlap.dir/build.make CMakeFiles/demo_16_stream_overlap.dir/build
+.PHONY : demo_16_stream_overlap/fast
+
+#=============================================================================
+# Target rules for targets named demo_17_texture_memory
+
+# Build rule for target.
+demo_17_texture_memory: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_17_texture_memory
+.PHONY : demo_17_texture_memory
+
+# fast build rule for target.
+demo_17_texture_memory/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_17_texture_memory.dir/build.make CMakeFiles/demo_17_texture_memory.dir/build
+.PHONY : demo_17_texture_memory/fast
+
+#=============================================================================
 # Target rules for targets named cuda_demo
 
 # Build rule for target.
@@ -610,6 +662,102 @@ src/13_l2_persistence.cu.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_13_l2_persistence.dir/build.make CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.s
 .PHONY : src/13_l2_persistence.cu.s
 
+src/14_cuda_graphs.o: src/14_cuda_graphs.cu.o
+.PHONY : src/14_cuda_graphs.o
+
+# target to build an object file
+src/14_cuda_graphs.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_14_cuda_graphs.dir/build.make CMakeFiles/demo_14_cuda_graphs.dir/src/14_cuda_graphs.cu.o
+.PHONY : src/14_cuda_graphs.cu.o
+
+src/14_cuda_graphs.i: src/14_cuda_graphs.cu.i
+.PHONY : src/14_cuda_graphs.i
+
+# target to preprocess a source file
+src/14_cuda_graphs.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_14_cuda_graphs.dir/build.make CMakeFiles/demo_14_cuda_graphs.dir/src/14_cuda_graphs.cu.i
+.PHONY : src/14_cuda_graphs.cu.i
+
+src/14_cuda_graphs.s: src/14_cuda_graphs.cu.s
+.PHONY : src/14_cuda_graphs.s
+
+# target to generate assembly for a file
+src/14_cuda_graphs.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_14_cuda_graphs.dir/build.make CMakeFiles/demo_14_cuda_graphs.dir/src/14_cuda_graphs.cu.s
+.PHONY : src/14_cuda_graphs.cu.s
+
+src/15_wmma_matmul.o: src/15_wmma_matmul.cu.o
+.PHONY : src/15_wmma_matmul.o
+
+# target to build an object file
+src/15_wmma_matmul.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_15_wmma_matmul.dir/build.make CMakeFiles/demo_15_wmma_matmul.dir/src/15_wmma_matmul.cu.o
+.PHONY : src/15_wmma_matmul.cu.o
+
+src/15_wmma_matmul.i: src/15_wmma_matmul.cu.i
+.PHONY : src/15_wmma_matmul.i
+
+# target to preprocess a source file
+src/15_wmma_matmul.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_15_wmma_matmul.dir/build.make CMakeFiles/demo_15_wmma_matmul.dir/src/15_wmma_matmul.cu.i
+.PHONY : src/15_wmma_matmul.cu.i
+
+src/15_wmma_matmul.s: src/15_wmma_matmul.cu.s
+.PHONY : src/15_wmma_matmul.s
+
+# target to generate assembly for a file
+src/15_wmma_matmul.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_15_wmma_matmul.dir/build.make CMakeFiles/demo_15_wmma_matmul.dir/src/15_wmma_matmul.cu.s
+.PHONY : src/15_wmma_matmul.cu.s
+
+src/16_stream_overlap.o: src/16_stream_overlap.cu.o
+.PHONY : src/16_stream_overlap.o
+
+# target to build an object file
+src/16_stream_overlap.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_16_stream_overlap.dir/build.make CMakeFiles/demo_16_stream_overlap.dir/src/16_stream_overlap.cu.o
+.PHONY : src/16_stream_overlap.cu.o
+
+src/16_stream_overlap.i: src/16_stream_overlap.cu.i
+.PHONY : src/16_stream_overlap.i
+
+# target to preprocess a source file
+src/16_stream_overlap.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_16_stream_overlap.dir/build.make CMakeFiles/demo_16_stream_overlap.dir/src/16_stream_overlap.cu.i
+.PHONY : src/16_stream_overlap.cu.i
+
+src/16_stream_overlap.s: src/16_stream_overlap.cu.s
+.PHONY : src/16_stream_overlap.s
+
+# target to generate assembly for a file
+src/16_stream_overlap.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_16_stream_overlap.dir/build.make CMakeFiles/demo_16_stream_overlap.dir/src/16_stream_overlap.cu.s
+.PHONY : src/16_stream_overlap.cu.s
+
+src/17_texture_memory.o: src/17_texture_memory.cu.o
+.PHONY : src/17_texture_memory.o
+
+# target to build an object file
+src/17_texture_memory.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_17_texture_memory.dir/build.make CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.o
+.PHONY : src/17_texture_memory.cu.o
+
+src/17_texture_memory.i: src/17_texture_memory.cu.i
+.PHONY : src/17_texture_memory.i
+
+# target to preprocess a source file
+src/17_texture_memory.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_17_texture_memory.dir/build.make CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.i
+.PHONY : src/17_texture_memory.cu.i
+
+src/17_texture_memory.s: src/17_texture_memory.cu.s
+.PHONY : src/17_texture_memory.s
+
+# target to generate assembly for a file
+src/17_texture_memory.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_17_texture_memory.dir/build.make CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.s
+.PHONY : src/17_texture_memory.cu.s
+
 src/main.o: src/main.cu.o
 .PHONY : src/main.o
 
@@ -656,6 +804,10 @@ help:
 	@echo "... demo_11_async_copy"
 	@echo "... demo_12_warp_match"
 	@echo "... demo_13_l2_persistence"
+	@echo "... demo_14_cuda_graphs"
+	@echo "... demo_15_wmma_matmul"
+	@echo "... demo_16_stream_overlap"
+	@echo "... demo_17_texture_memory"
 	@echo "... src/01_device_properties.o"
 	@echo "... src/01_device_properties.i"
 	@echo "... src/01_device_properties.s"
@@ -695,6 +847,18 @@ help:
 	@echo "... src/13_l2_persistence.o"
 	@echo "... src/13_l2_persistence.i"
 	@echo "... src/13_l2_persistence.s"
+	@echo "... src/14_cuda_graphs.o"
+	@echo "... src/14_cuda_graphs.i"
+	@echo "... src/14_cuda_graphs.s"
+	@echo "... src/15_wmma_matmul.o"
+	@echo "... src/15_wmma_matmul.i"
+	@echo "... src/15_wmma_matmul.s"
+	@echo "... src/16_stream_overlap.o"
+	@echo "... src/16_stream_overlap.i"
+	@echo "... src/16_stream_overlap.s"
+	@echo "... src/17_texture_memory.o"
+	@echo "... src/17_texture_memory.i"
+	@echo "... src/17_texture_memory.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

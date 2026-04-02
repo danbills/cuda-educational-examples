@@ -35,6 +35,10 @@ void run_demo_10_dimension_penalty();
 void run_demo_11_async_copy();
 void run_demo_12_warp_match();
 void run_demo_13_l2_persistence();
+void run_demo_14_cuda_graphs();
+void run_demo_15_wmma_matmul();
+void run_demo_16_stream_overlap();
+void run_demo_17_texture_memory();
 
 int main() {
     // ── Select GPU 0 and print a quick identity banner ────────────────────
@@ -67,6 +71,10 @@ int main() {
     run_demo_11_async_copy();
     run_demo_12_warp_match();
     run_demo_13_l2_persistence();
+    run_demo_14_cuda_graphs();
+    run_demo_15_wmma_matmul();
+    run_demo_16_stream_overlap();
+    run_demo_17_texture_memory();
 
     // ── Architectural Survey (Hopper/Blackwell Only) ──────────────────────
     print_banner("Architectural Survey: Hopper & Blackwell Hardware Primitives");
@@ -90,4 +98,3 @@ int main() {
     std::printf("\nAll demos completed successfully.\n\n");
     return 0;
 }
-

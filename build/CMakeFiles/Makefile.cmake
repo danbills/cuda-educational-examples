@@ -73,5 +73,9 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/demo_11_async_copy.dir/DependInfo.cmake"
   "CMakeFiles/demo_12_warp_match.dir/DependInfo.cmake"
   "CMakeFiles/demo_13_l2_persistence.dir/DependInfo.cmake"
+  "CMakeFiles/demo_14_cuda_graphs.dir/DependInfo.cmake"
+  "CMakeFiles/demo_15_wmma_matmul.dir/DependInfo.cmake"
+  "CMakeFiles/demo_16_stream_overlap.dir/DependInfo.cmake"
+  "CMakeFiles/demo_17_texture_memory.dir/DependInfo.cmake"
   "CMakeFiles/cuda_demo.dir/DependInfo.cmake"
   )

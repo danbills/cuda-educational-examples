@@ -105,7 +105,11 @@ cuda_demo_EXTERNAL_OBJECTS = \
 "/home/dan/cuda/build/CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.o" \
-"/home/dan/cuda/build/CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o"
+"/home/dan/cuda/build/CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_14_cuda_graphs.dir/src/14_cuda_graphs.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_15_wmma_matmul.dir/src/15_wmma_matmul.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_16_stream_overlap.dir/src/16_stream_overlap.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.o"
 
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/cuda_demo.dir/src/main.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_01_device_properties.dir/src/01_device_properties.cu.o
@@ -121,6 +125,10 @@ CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_10_dimension_penal
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o
+CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_14_cuda_graphs.dir/src/14_cuda_graphs.cu.o
+CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_15_wmma_matmul.dir/src/15_wmma_matmul.cu.o
+CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_16_stream_overlap.dir/src/16_stream_overlap.cu.o
+CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/cuda_demo.dir/build.make
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: /opt/cuda/lib/libcudart.so
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: /opt/cuda/lib/libcublas.so
@@ -155,7 +163,11 @@ cuda_demo_EXTERNAL_OBJECTS = \
 "/home/dan/cuda/build/CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.o" \
-"/home/dan/cuda/build/CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o"
+"/home/dan/cuda/build/CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_14_cuda_graphs.dir/src/14_cuda_graphs.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_15_wmma_matmul.dir/src/15_wmma_matmul.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_16_stream_overlap.dir/src/16_stream_overlap.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.o"
 
 cuda_demo: CMakeFiles/cuda_demo.dir/src/main.cu.o
 cuda_demo: CMakeFiles/demo_01_device_properties.dir/src/01_device_properties.cu.o
@@ -171,6 +183,10 @@ cuda_demo: CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.
 cuda_demo: CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.o
 cuda_demo: CMakeFiles/demo_12_warp_match.dir/src/12_warp_match.cu.o
 cuda_demo: CMakeFiles/demo_13_l2_persistence.dir/src/13_l2_persistence.cu.o
+cuda_demo: CMakeFiles/demo_14_cuda_graphs.dir/src/14_cuda_graphs.cu.o
+cuda_demo: CMakeFiles/demo_15_wmma_matmul.dir/src/15_wmma_matmul.cu.o
+cuda_demo: CMakeFiles/demo_16_stream_overlap.dir/src/16_stream_overlap.cu.o
+cuda_demo: CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.o
 cuda_demo: CMakeFiles/cuda_demo.dir/build.make
 cuda_demo: /opt/cuda/lib/libcudart.so
 cuda_demo: /opt/cuda/lib/libcublas.so

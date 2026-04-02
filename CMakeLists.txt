@@ -62,7 +62,11 @@ foreach(demo 01_device_properties
              10_dimension_penalty
              11_async_copy
              12_warp_match
-             13_l2_persistence)
+             13_l2_persistence
+             14_cuda_graphs
+             15_wmma_matmul
+             16_stream_overlap
+             17_texture_memory)
     add_library(demo_${demo} OBJECT src/${demo}.cu)
     target_include_directories(demo_${demo} PUBLIC ${CMAKE_SOURCE_DIR}/include)
     set_target_properties(demo_${demo} PROPERTIES
@@ -85,6 +89,10 @@ add_executable(cuda_demo
     $<TARGET_OBJECTS:demo_11_async_copy>
     $<TARGET_OBJECTS:demo_12_warp_match>
     $<TARGET_OBJECTS:demo_13_l2_persistence>
+    $<TARGET_OBJECTS:demo_14_cuda_graphs>
+    $<TARGET_OBJECTS:demo_15_wmma_matmul>
+    $<TARGET_OBJECTS:demo_16_stream_overlap>
+    $<TARGET_OBJECTS:demo_17_texture_memory>
 )
 
 target_include_directories(cuda_demo PRIVATE ${CMAKE_SOURCE_DIR}/include)

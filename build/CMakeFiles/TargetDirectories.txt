@@ -11,6 +11,10 @@
 /home/dan/cuda/build/CMakeFiles/demo_11_async_copy.dir
 /home/dan/cuda/build/CMakeFiles/demo_12_warp_match.dir
 /home/dan/cuda/build/CMakeFiles/demo_13_l2_persistence.dir
+/home/dan/cuda/build/CMakeFiles/demo_14_cuda_graphs.dir
+/home/dan/cuda/build/CMakeFiles/demo_15_wmma_matmul.dir
+/home/dan/cuda/build/CMakeFiles/demo_16_stream_overlap.dir
+/home/dan/cuda/build/CMakeFiles/demo_17_texture_memory.dir
 /home/dan/cuda/build/CMakeFiles/cuda_demo.dir
 /home/dan/cuda/build/CMakeFiles/edit_cache.dir
 /home/dan/cuda/build/CMakeFiles/rebuild_cache.dir

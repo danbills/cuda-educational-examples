@@ -76,6 +76,10 @@ all: CMakeFiles/demo_10_dimension_penalty.dir/all
 all: CMakeFiles/demo_11_async_copy.dir/all
 all: CMakeFiles/demo_12_warp_match.dir/all
 all: CMakeFiles/demo_13_l2_persistence.dir/all
+all: CMakeFiles/demo_14_cuda_graphs.dir/all
+all: CMakeFiles/demo_15_wmma_matmul.dir/all
+all: CMakeFiles/demo_16_stream_overlap.dir/all
+all: CMakeFiles/demo_17_texture_memory.dir/all
 all: CMakeFiles/cuda_demo.dir/all
 .PHONY : all
 
@@ -93,6 +97,10 @@ codegen: CMakeFiles/demo_10_dimension_penalty.dir/codegen
 codegen: CMakeFiles/demo_11_async_copy.dir/codegen
 codegen: CMakeFiles/demo_12_warp_match.dir/codegen
 codegen: CMakeFiles/demo_13_l2_persistence.dir/codegen
+codegen: CMakeFiles/demo_14_cuda_graphs.dir/codegen
+codegen: CMakeFiles/demo_15_wmma_matmul.dir/codegen
+codegen: CMakeFiles/demo_16_stream_overlap.dir/codegen
+codegen: CMakeFiles/demo_17_texture_memory.dir/codegen
 codegen: CMakeFiles/cuda_demo.dir/codegen
 .PHONY : codegen
 
@@ -114,6 +122,10 @@ clean: CMakeFiles/demo_10_dimension_penalty.dir/clean
 clean: CMakeFiles/demo_11_async_copy.dir/clean
 clean: CMakeFiles/demo_12_warp_match.dir/clean
 clean: CMakeFiles/demo_13_l2_persistence.dir/clean
+clean: CMakeFiles/demo_14_cuda_graphs.dir/clean
+clean: CMakeFiles/demo_15_wmma_matmul.dir/clean
+clean: CMakeFiles/demo_16_stream_overlap.dir/clean
+clean: CMakeFiles/demo_17_texture_memory.dir/clean
 clean: CMakeFiles/cuda_demo.dir/clean
 .PHONY : clean
 
@@ -534,6 +546,134 @@ CMakeFiles/demo_13_l2_persistence.dir/clean:
 .PHONY : CMakeFiles/demo_13_l2_persistence.dir/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/demo_14_cuda_graphs.dir
+
+# All Build rule for target.
+CMakeFiles/demo_14_cuda_graphs.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_14_cuda_graphs.dir/build.make CMakeFiles/demo_14_cuda_graphs.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_14_cuda_graphs.dir/build.make CMakeFiles/demo_14_cuda_graphs.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=17 "Built target demo_14_cuda_graphs"
+.PHONY : CMakeFiles/demo_14_cuda_graphs.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/demo_14_cuda_graphs.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_14_cuda_graphs.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 0
+.PHONY : CMakeFiles/demo_14_cuda_graphs.dir/rule
+
+# Convenience name for target.
+demo_14_cuda_graphs: CMakeFiles/demo_14_cuda_graphs.dir/rule
+.PHONY : demo_14_cuda_graphs
+
+# codegen rule for target.
+CMakeFiles/demo_14_cuda_graphs.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_14_cuda_graphs.dir/build.make CMakeFiles/demo_14_cuda_graphs.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=17 "Finished codegen for target demo_14_cuda_graphs"
+.PHONY : CMakeFiles/demo_14_cuda_graphs.dir/codegen
+
+# clean rule for target.
+CMakeFiles/demo_14_cuda_graphs.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_14_cuda_graphs.dir/build.make CMakeFiles/demo_14_cuda_graphs.dir/clean
+.PHONY : CMakeFiles/demo_14_cuda_graphs.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/demo_15_wmma_matmul.dir
+
+# All Build rule for target.
+CMakeFiles/demo_15_wmma_matmul.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_15_wmma_matmul.dir/build.make CMakeFiles/demo_15_wmma_matmul.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_15_wmma_matmul.dir/build.make CMakeFiles/demo_15_wmma_matmul.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=18 "Built target demo_15_wmma_matmul"
+.PHONY : CMakeFiles/demo_15_wmma_matmul.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/demo_15_wmma_matmul.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_15_wmma_matmul.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 0
+.PHONY : CMakeFiles/demo_15_wmma_matmul.dir/rule
+
+# Convenience name for target.
+demo_15_wmma_matmul: CMakeFiles/demo_15_wmma_matmul.dir/rule
+.PHONY : demo_15_wmma_matmul
+
+# codegen rule for target.
+CMakeFiles/demo_15_wmma_matmul.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_15_wmma_matmul.dir/build.make CMakeFiles/demo_15_wmma_matmul.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=18 "Finished codegen for target demo_15_wmma_matmul"
+.PHONY : CMakeFiles/demo_15_wmma_matmul.dir/codegen
+
+# clean rule for target.
+CMakeFiles/demo_15_wmma_matmul.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_15_wmma_matmul.dir/build.make CMakeFiles/demo_15_wmma_matmul.dir/clean
+.PHONY : CMakeFiles/demo_15_wmma_matmul.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/demo_16_stream_overlap.dir
+
+# All Build rule for target.
+CMakeFiles/demo_16_stream_overlap.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_16_stream_overlap.dir/build.make CMakeFiles/demo_16_stream_overlap.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_16_stream_overlap.dir/build.make CMakeFiles/demo_16_stream_overlap.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=19 "Built target demo_16_stream_overlap"
+.PHONY : CMakeFiles/demo_16_stream_overlap.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/demo_16_stream_overlap.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_16_stream_overlap.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 0
+.PHONY : CMakeFiles/demo_16_stream_overlap.dir/rule
+
+# Convenience name for target.
+demo_16_stream_overlap: CMakeFiles/demo_16_stream_overlap.dir/rule
+.PHONY : demo_16_stream_overlap
+
+# codegen rule for target.
+CMakeFiles/demo_16_stream_overlap.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_16_stream_overlap.dir/build.make CMakeFiles/demo_16_stream_overlap.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=19 "Finished codegen for target demo_16_stream_overlap"
+.PHONY : CMakeFiles/demo_16_stream_overlap.dir/codegen
+
+# clean rule for target.
+CMakeFiles/demo_16_stream_overlap.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_16_stream_overlap.dir/build.make CMakeFiles/demo_16_stream_overlap.dir/clean
+.PHONY : CMakeFiles/demo_16_stream_overlap.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/demo_17_texture_memory.dir
+
+# All Build rule for target.
+CMakeFiles/demo_17_texture_memory.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_17_texture_memory.dir/build.make CMakeFiles/demo_17_texture_memory.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_17_texture_memory.dir/build.make CMakeFiles/demo_17_texture_memory.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=20 "Built target demo_17_texture_memory"
+.PHONY : CMakeFiles/demo_17_texture_memory.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/demo_17_texture_memory.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_17_texture_memory.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 0
+.PHONY : CMakeFiles/demo_17_texture_memory.dir/rule
+
+# Convenience name for target.
+demo_17_texture_memory: CMakeFiles/demo_17_texture_memory.dir/rule
+.PHONY : demo_17_texture_memory
+
+# codegen rule for target.
+CMakeFiles/demo_17_texture_memory.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_17_texture_memory.dir/build.make CMakeFiles/demo_17_texture_memory.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=20 "Finished codegen for target demo_17_texture_memory"
+.PHONY : CMakeFiles/demo_17_texture_memory.dir/codegen
+
+# clean rule for target.
+CMakeFiles/demo_17_texture_memory.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_17_texture_memory.dir/build.make CMakeFiles/demo_17_texture_memory.dir/clean
+.PHONY : CMakeFiles/demo_17_texture_memory.dir/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/cuda_demo.dir
 
 # All Build rule for target.
@@ -550,6 +690,10 @@ CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_10_dimension_penalty.dir/all
 CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_11_async_copy.dir/all
 CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_12_warp_match.dir/all
 CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_13_l2_persistence.dir/all
+CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_14_cuda_graphs.dir/all
+CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_15_wmma_matmul.dir/all
+CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_16_stream_overlap.dir/all
+CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_17_texture_memory.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cuda_demo.dir/build.make CMakeFiles/cuda_demo.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cuda_demo.dir/build.make CMakeFiles/cuda_demo.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=1,2,3 "Built target cuda_demo"
@@ -557,7 +701,7 @@ CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_13_l2_persistence.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/cuda_demo.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 16
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 20
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/cuda_demo.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 0
 .PHONY : CMakeFiles/cuda_demo.dir/rule
