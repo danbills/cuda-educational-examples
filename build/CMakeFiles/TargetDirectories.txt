@@ -1,0 +1,13 @@
+/home/dan/cuda/build/CMakeFiles/demo_01_device_properties.dir
+/home/dan/cuda/build/CMakeFiles/demo_02_thread_indexing.dir
+/home/dan/cuda/build/CMakeFiles/demo_03_warps_and_sms.dir
+/home/dan/cuda/build/CMakeFiles/demo_04_memory_hierarchy.dir
+/home/dan/cuda/build/CMakeFiles/demo_05_occupancy.dir
+/home/dan/cuda/build/CMakeFiles/demo_06_cublas_matmul.dir
+/home/dan/cuda/build/CMakeFiles/demo_07_batched_inference.dir
+/home/dan/cuda/build/CMakeFiles/demo_08_fused_ops.dir
+/home/dan/cuda/build/CMakeFiles/demo_09_int8_fp8.dir
+/home/dan/cuda/build/CMakeFiles/demo_10_dimension_penalty.dir
+/home/dan/cuda/build/CMakeFiles/cuda_demo.dir
+/home/dan/cuda/build/CMakeFiles/edit_cache.dir
+/home/dan/cuda/build/CMakeFiles/rebuild_cache.dir

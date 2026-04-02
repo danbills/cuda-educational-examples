@@ -1,0 +1,1 @@
+/usr/bin/g++ -Wl,--dependency-file=CMakeFiles/cuda_demo.dir/link.d @CMakeFiles/cuda_demo.dir/objects1.rsp CMakeFiles/cuda_demo.dir/cmake_device_link.o -o cuda_demo @CMakeFiles/cuda_demo.dir/linkLibs.rsp -L"/opt/cuda/targets/x86_64-linux/lib/stubs" -L"/opt/cuda/targets/x86_64-linux/lib"
