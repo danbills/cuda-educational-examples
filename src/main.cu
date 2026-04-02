@@ -41,6 +41,9 @@ void run_demo_16_stream_overlap();
 void run_demo_17_texture_memory();
 void run_demo_18_wmma_fusion();
 void run_demo_19_tiled_wmma();
+void run_demo_20_fp8_tensor_cores();
+void run_demo_21_l2_mega_cache();
+void run_demo_22_bfloat16x2_packed();
 
 int main() {
     // ── Select GPU 0 and print a quick identity banner ────────────────────
@@ -79,6 +82,9 @@ int main() {
     run_demo_17_texture_memory();
     run_demo_18_wmma_fusion();
     run_demo_19_tiled_wmma();
+    run_demo_20_fp8_tensor_cores();
+    run_demo_21_l2_mega_cache();
+    run_demo_22_bfloat16x2_packed();
 
     // ── Architectural Survey (Hopper/Blackwell Only) ──────────────────────
     print_banner("Architectural Survey: Hopper & Blackwell Hardware Primitives");

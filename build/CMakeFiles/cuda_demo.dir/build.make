@@ -111,7 +111,10 @@ cuda_demo_EXTERNAL_OBJECTS = \
 "/home/dan/cuda/build/CMakeFiles/demo_16_stream_overlap.dir/src/16_stream_overlap.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_18_wmma_fusion.dir/src/18_wmma_fusion.cu.o" \
-"/home/dan/cuda/build/CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.o"
+"/home/dan/cuda/build/CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_20_fp8_tensor_cores.dir/src/20_fp8_tensor_cores.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_21_l2_mega_cache.dir/src/21_l2_mega_cache.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_22_bfloat16x2_packed.dir/src/22_bfloat16x2_packed.cu.o"
 
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/cuda_demo.dir/src/main.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_01_device_properties.dir/src/01_device_properties.cu.o
@@ -133,6 +136,9 @@ CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_16_stream_overlap.
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_18_wmma_fusion.dir/src/18_wmma_fusion.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.o
+CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_20_fp8_tensor_cores.dir/src/20_fp8_tensor_cores.cu.o
+CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_21_l2_mega_cache.dir/src/21_l2_mega_cache.cu.o
+CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/demo_22_bfloat16x2_packed.dir/src/22_bfloat16x2_packed.cu.o
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: CMakeFiles/cuda_demo.dir/build.make
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: /opt/cuda/lib/libcudart.so
 CMakeFiles/cuda_demo.dir/cmake_device_link.o: /opt/cuda/lib/libcublas.so
@@ -173,7 +179,10 @@ cuda_demo_EXTERNAL_OBJECTS = \
 "/home/dan/cuda/build/CMakeFiles/demo_16_stream_overlap.dir/src/16_stream_overlap.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.o" \
 "/home/dan/cuda/build/CMakeFiles/demo_18_wmma_fusion.dir/src/18_wmma_fusion.cu.o" \
-"/home/dan/cuda/build/CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.o"
+"/home/dan/cuda/build/CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_20_fp8_tensor_cores.dir/src/20_fp8_tensor_cores.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_21_l2_mega_cache.dir/src/21_l2_mega_cache.cu.o" \
+"/home/dan/cuda/build/CMakeFiles/demo_22_bfloat16x2_packed.dir/src/22_bfloat16x2_packed.cu.o"
 
 cuda_demo: CMakeFiles/cuda_demo.dir/src/main.cu.o
 cuda_demo: CMakeFiles/demo_01_device_properties.dir/src/01_device_properties.cu.o
@@ -195,6 +204,9 @@ cuda_demo: CMakeFiles/demo_16_stream_overlap.dir/src/16_stream_overlap.cu.o
 cuda_demo: CMakeFiles/demo_17_texture_memory.dir/src/17_texture_memory.cu.o
 cuda_demo: CMakeFiles/demo_18_wmma_fusion.dir/src/18_wmma_fusion.cu.o
 cuda_demo: CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.o
+cuda_demo: CMakeFiles/demo_20_fp8_tensor_cores.dir/src/20_fp8_tensor_cores.cu.o
+cuda_demo: CMakeFiles/demo_21_l2_mega_cache.dir/src/21_l2_mega_cache.cu.o
+cuda_demo: CMakeFiles/demo_22_bfloat16x2_packed.dir/src/22_bfloat16x2_packed.cu.o
 cuda_demo: CMakeFiles/cuda_demo.dir/build.make
 cuda_demo: /opt/cuda/lib/libcudart.so
 cuda_demo: /opt/cuda/lib/libcublas.so

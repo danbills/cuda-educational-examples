@@ -364,6 +364,45 @@ demo_19_tiled_wmma/fast:
 .PHONY : demo_19_tiled_wmma/fast
 
 #=============================================================================
+# Target rules for targets named demo_20_fp8_tensor_cores
+
+# Build rule for target.
+demo_20_fp8_tensor_cores: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_20_fp8_tensor_cores
+.PHONY : demo_20_fp8_tensor_cores
+
+# fast build rule for target.
+demo_20_fp8_tensor_cores/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_20_fp8_tensor_cores.dir/build.make CMakeFiles/demo_20_fp8_tensor_cores.dir/build
+.PHONY : demo_20_fp8_tensor_cores/fast
+
+#=============================================================================
+# Target rules for targets named demo_21_l2_mega_cache
+
+# Build rule for target.
+demo_21_l2_mega_cache: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_21_l2_mega_cache
+.PHONY : demo_21_l2_mega_cache
+
+# fast build rule for target.
+demo_21_l2_mega_cache/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_21_l2_mega_cache.dir/build.make CMakeFiles/demo_21_l2_mega_cache.dir/build
+.PHONY : demo_21_l2_mega_cache/fast
+
+#=============================================================================
+# Target rules for targets named demo_22_bfloat16x2_packed
+
+# Build rule for target.
+demo_22_bfloat16x2_packed: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 demo_22_bfloat16x2_packed
+.PHONY : demo_22_bfloat16x2_packed
+
+# fast build rule for target.
+demo_22_bfloat16x2_packed/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_22_bfloat16x2_packed.dir/build.make CMakeFiles/demo_22_bfloat16x2_packed.dir/build
+.PHONY : demo_22_bfloat16x2_packed/fast
+
+#=============================================================================
 # Target rules for targets named cuda_demo
 
 # Build rule for target.
@@ -832,6 +871,78 @@ src/19_tiled_wmma.cu.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_19_tiled_wmma.dir/build.make CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.s
 .PHONY : src/19_tiled_wmma.cu.s
 
+src/20_fp8_tensor_cores.o: src/20_fp8_tensor_cores.cu.o
+.PHONY : src/20_fp8_tensor_cores.o
+
+# target to build an object file
+src/20_fp8_tensor_cores.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_20_fp8_tensor_cores.dir/build.make CMakeFiles/demo_20_fp8_tensor_cores.dir/src/20_fp8_tensor_cores.cu.o
+.PHONY : src/20_fp8_tensor_cores.cu.o
+
+src/20_fp8_tensor_cores.i: src/20_fp8_tensor_cores.cu.i
+.PHONY : src/20_fp8_tensor_cores.i
+
+# target to preprocess a source file
+src/20_fp8_tensor_cores.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_20_fp8_tensor_cores.dir/build.make CMakeFiles/demo_20_fp8_tensor_cores.dir/src/20_fp8_tensor_cores.cu.i
+.PHONY : src/20_fp8_tensor_cores.cu.i
+
+src/20_fp8_tensor_cores.s: src/20_fp8_tensor_cores.cu.s
+.PHONY : src/20_fp8_tensor_cores.s
+
+# target to generate assembly for a file
+src/20_fp8_tensor_cores.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_20_fp8_tensor_cores.dir/build.make CMakeFiles/demo_20_fp8_tensor_cores.dir/src/20_fp8_tensor_cores.cu.s
+.PHONY : src/20_fp8_tensor_cores.cu.s
+
+src/21_l2_mega_cache.o: src/21_l2_mega_cache.cu.o
+.PHONY : src/21_l2_mega_cache.o
+
+# target to build an object file
+src/21_l2_mega_cache.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_21_l2_mega_cache.dir/build.make CMakeFiles/demo_21_l2_mega_cache.dir/src/21_l2_mega_cache.cu.o
+.PHONY : src/21_l2_mega_cache.cu.o
+
+src/21_l2_mega_cache.i: src/21_l2_mega_cache.cu.i
+.PHONY : src/21_l2_mega_cache.i
+
+# target to preprocess a source file
+src/21_l2_mega_cache.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_21_l2_mega_cache.dir/build.make CMakeFiles/demo_21_l2_mega_cache.dir/src/21_l2_mega_cache.cu.i
+.PHONY : src/21_l2_mega_cache.cu.i
+
+src/21_l2_mega_cache.s: src/21_l2_mega_cache.cu.s
+.PHONY : src/21_l2_mega_cache.s
+
+# target to generate assembly for a file
+src/21_l2_mega_cache.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_21_l2_mega_cache.dir/build.make CMakeFiles/demo_21_l2_mega_cache.dir/src/21_l2_mega_cache.cu.s
+.PHONY : src/21_l2_mega_cache.cu.s
+
+src/22_bfloat16x2_packed.o: src/22_bfloat16x2_packed.cu.o
+.PHONY : src/22_bfloat16x2_packed.o
+
+# target to build an object file
+src/22_bfloat16x2_packed.cu.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_22_bfloat16x2_packed.dir/build.make CMakeFiles/demo_22_bfloat16x2_packed.dir/src/22_bfloat16x2_packed.cu.o
+.PHONY : src/22_bfloat16x2_packed.cu.o
+
+src/22_bfloat16x2_packed.i: src/22_bfloat16x2_packed.cu.i
+.PHONY : src/22_bfloat16x2_packed.i
+
+# target to preprocess a source file
+src/22_bfloat16x2_packed.cu.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_22_bfloat16x2_packed.dir/build.make CMakeFiles/demo_22_bfloat16x2_packed.dir/src/22_bfloat16x2_packed.cu.i
+.PHONY : src/22_bfloat16x2_packed.cu.i
+
+src/22_bfloat16x2_packed.s: src/22_bfloat16x2_packed.cu.s
+.PHONY : src/22_bfloat16x2_packed.s
+
+# target to generate assembly for a file
+src/22_bfloat16x2_packed.cu.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_22_bfloat16x2_packed.dir/build.make CMakeFiles/demo_22_bfloat16x2_packed.dir/src/22_bfloat16x2_packed.cu.s
+.PHONY : src/22_bfloat16x2_packed.cu.s
+
 src/main.o: src/main.cu.o
 .PHONY : src/main.o
 
@@ -884,6 +995,9 @@ help:
 	@echo "... demo_17_texture_memory"
 	@echo "... demo_18_wmma_fusion"
 	@echo "... demo_19_tiled_wmma"
+	@echo "... demo_20_fp8_tensor_cores"
+	@echo "... demo_21_l2_mega_cache"
+	@echo "... demo_22_bfloat16x2_packed"
 	@echo "... src/01_device_properties.o"
 	@echo "... src/01_device_properties.i"
 	@echo "... src/01_device_properties.s"
@@ -941,6 +1055,15 @@ help:
 	@echo "... src/19_tiled_wmma.o"
 	@echo "... src/19_tiled_wmma.i"
 	@echo "... src/19_tiled_wmma.s"
+	@echo "... src/20_fp8_tensor_cores.o"
+	@echo "... src/20_fp8_tensor_cores.i"
+	@echo "... src/20_fp8_tensor_cores.s"
+	@echo "... src/21_l2_mega_cache.o"
+	@echo "... src/21_l2_mega_cache.i"
+	@echo "... src/21_l2_mega_cache.s"
+	@echo "... src/22_bfloat16x2_packed.o"
+	@echo "... src/22_bfloat16x2_packed.i"
+	@echo "... src/22_bfloat16x2_packed.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

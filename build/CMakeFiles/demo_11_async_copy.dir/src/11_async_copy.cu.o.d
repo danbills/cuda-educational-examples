@@ -754,6 +754,9 @@ CMakeFiles/demo_11_async_copy.dir/src/11_async_copy.cu.o : /home/dan/cuda/src/11
     /opt/cuda/bin/../targets/x86_64-linux/include/cooperative_groups/details/partitioning.h \
     /opt/cuda/bin/../targets/x86_64-linux/include/cooperative_groups/details/invoke.h \
     /home/dan/cuda/include/cuda_demo_utils.cuh \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cublas_v2.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cublas_api.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuComplex.h \
     /opt/cuda/targets/x86_64-linux/include/cccl/cuda/std/__thread/threading_support_pthread.h \
     /opt/cuda/targets/x86_64-linux/include/cccl/cuda/std/__utility/cmp.h \
     /usr/include/semaphore.h \

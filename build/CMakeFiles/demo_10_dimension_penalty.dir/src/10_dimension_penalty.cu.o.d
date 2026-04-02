@@ -226,4 +226,19 @@ CMakeFiles/demo_10_dimension_penalty.dir/src/10_dimension_penalty.cu.o : /home/d
     /usr/include/c++/15.2.1/utility \
     /usr/include/c++/15.2.1/bits/stl_relops.h \
     /usr/include/c++/15.2.1/cstdio \
-    /home/dan/cuda/include/cuda_demo_utils.cuh
+    /home/dan/cuda/include/cuda_demo_utils.cuh \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cublas_v2.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cublas_api.h \
+    /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include/stdint.h \
+    /usr/include/stdint.h \
+    /usr/include/bits/wchar.h \
+    /usr/include/bits/stdint-uintn.h \
+    /usr/include/bits/stdint-least.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuComplex.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuda_fp16.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/nv/target \
+    /opt/cuda/bin/../targets/x86_64-linux/include/nv/detail/__target_macros \
+    /opt/cuda/bin/../targets/x86_64-linux/include/nv/detail/__preprocessor \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuda_fp16.hpp \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuda_bf16.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuda_bf16.hpp

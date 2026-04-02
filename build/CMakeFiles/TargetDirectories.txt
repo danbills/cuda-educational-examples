@@ -17,6 +17,9 @@
 /home/dan/cuda/build/CMakeFiles/demo_17_texture_memory.dir
 /home/dan/cuda/build/CMakeFiles/demo_18_wmma_fusion.dir
 /home/dan/cuda/build/CMakeFiles/demo_19_tiled_wmma.dir
+/home/dan/cuda/build/CMakeFiles/demo_20_fp8_tensor_cores.dir
+/home/dan/cuda/build/CMakeFiles/demo_21_l2_mega_cache.dir
+/home/dan/cuda/build/CMakeFiles/demo_22_bfloat16x2_packed.dir
 /home/dan/cuda/build/CMakeFiles/cuda_demo.dir
 /home/dan/cuda/build/CMakeFiles/edit_cache.dir
 /home/dan/cuda/build/CMakeFiles/rebuild_cache.dir

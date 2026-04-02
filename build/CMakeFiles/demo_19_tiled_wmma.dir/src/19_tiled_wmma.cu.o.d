@@ -236,4 +236,12 @@ CMakeFiles/demo_19_tiled_wmma.dir/src/19_tiled_wmma.cu.o : /home/dan/cuda/src/19
     /opt/cuda/bin/../targets/x86_64-linux/include/cuda_bf16.h \
     /opt/cuda/bin/../targets/x86_64-linux/include/cuda_bf16.hpp \
     /opt/cuda/bin/../targets/x86_64-linux/include/crt/mma.hpp \
-    /home/dan/cuda/include/cuda_demo_utils.cuh
+    /home/dan/cuda/include/cuda_demo_utils.cuh \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cublas_v2.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cublas_api.h \
+    /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include/stdint.h \
+    /usr/include/stdint.h \
+    /usr/include/bits/wchar.h \
+    /usr/include/bits/stdint-uintn.h \
+    /usr/include/bits/stdint-least.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuComplex.h

@@ -82,6 +82,9 @@ all: CMakeFiles/demo_16_stream_overlap.dir/all
 all: CMakeFiles/demo_17_texture_memory.dir/all
 all: CMakeFiles/demo_18_wmma_fusion.dir/all
 all: CMakeFiles/demo_19_tiled_wmma.dir/all
+all: CMakeFiles/demo_20_fp8_tensor_cores.dir/all
+all: CMakeFiles/demo_21_l2_mega_cache.dir/all
+all: CMakeFiles/demo_22_bfloat16x2_packed.dir/all
 all: CMakeFiles/cuda_demo.dir/all
 .PHONY : all
 
@@ -105,6 +108,9 @@ codegen: CMakeFiles/demo_16_stream_overlap.dir/codegen
 codegen: CMakeFiles/demo_17_texture_memory.dir/codegen
 codegen: CMakeFiles/demo_18_wmma_fusion.dir/codegen
 codegen: CMakeFiles/demo_19_tiled_wmma.dir/codegen
+codegen: CMakeFiles/demo_20_fp8_tensor_cores.dir/codegen
+codegen: CMakeFiles/demo_21_l2_mega_cache.dir/codegen
+codegen: CMakeFiles/demo_22_bfloat16x2_packed.dir/codegen
 codegen: CMakeFiles/cuda_demo.dir/codegen
 .PHONY : codegen
 
@@ -132,6 +138,9 @@ clean: CMakeFiles/demo_16_stream_overlap.dir/clean
 clean: CMakeFiles/demo_17_texture_memory.dir/clean
 clean: CMakeFiles/demo_18_wmma_fusion.dir/clean
 clean: CMakeFiles/demo_19_tiled_wmma.dir/clean
+clean: CMakeFiles/demo_20_fp8_tensor_cores.dir/clean
+clean: CMakeFiles/demo_21_l2_mega_cache.dir/clean
+clean: CMakeFiles/demo_22_bfloat16x2_packed.dir/clean
 clean: CMakeFiles/cuda_demo.dir/clean
 .PHONY : clean
 
@@ -744,6 +753,102 @@ CMakeFiles/demo_19_tiled_wmma.dir/clean:
 .PHONY : CMakeFiles/demo_19_tiled_wmma.dir/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/demo_20_fp8_tensor_cores.dir
+
+# All Build rule for target.
+CMakeFiles/demo_20_fp8_tensor_cores.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_20_fp8_tensor_cores.dir/build.make CMakeFiles/demo_20_fp8_tensor_cores.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_20_fp8_tensor_cores.dir/build.make CMakeFiles/demo_20_fp8_tensor_cores.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=23 "Built target demo_20_fp8_tensor_cores"
+.PHONY : CMakeFiles/demo_20_fp8_tensor_cores.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/demo_20_fp8_tensor_cores.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_20_fp8_tensor_cores.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 0
+.PHONY : CMakeFiles/demo_20_fp8_tensor_cores.dir/rule
+
+# Convenience name for target.
+demo_20_fp8_tensor_cores: CMakeFiles/demo_20_fp8_tensor_cores.dir/rule
+.PHONY : demo_20_fp8_tensor_cores
+
+# codegen rule for target.
+CMakeFiles/demo_20_fp8_tensor_cores.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_20_fp8_tensor_cores.dir/build.make CMakeFiles/demo_20_fp8_tensor_cores.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=23 "Finished codegen for target demo_20_fp8_tensor_cores"
+.PHONY : CMakeFiles/demo_20_fp8_tensor_cores.dir/codegen
+
+# clean rule for target.
+CMakeFiles/demo_20_fp8_tensor_cores.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_20_fp8_tensor_cores.dir/build.make CMakeFiles/demo_20_fp8_tensor_cores.dir/clean
+.PHONY : CMakeFiles/demo_20_fp8_tensor_cores.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/demo_21_l2_mega_cache.dir
+
+# All Build rule for target.
+CMakeFiles/demo_21_l2_mega_cache.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_21_l2_mega_cache.dir/build.make CMakeFiles/demo_21_l2_mega_cache.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_21_l2_mega_cache.dir/build.make CMakeFiles/demo_21_l2_mega_cache.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=24 "Built target demo_21_l2_mega_cache"
+.PHONY : CMakeFiles/demo_21_l2_mega_cache.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/demo_21_l2_mega_cache.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_21_l2_mega_cache.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 0
+.PHONY : CMakeFiles/demo_21_l2_mega_cache.dir/rule
+
+# Convenience name for target.
+demo_21_l2_mega_cache: CMakeFiles/demo_21_l2_mega_cache.dir/rule
+.PHONY : demo_21_l2_mega_cache
+
+# codegen rule for target.
+CMakeFiles/demo_21_l2_mega_cache.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_21_l2_mega_cache.dir/build.make CMakeFiles/demo_21_l2_mega_cache.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=24 "Finished codegen for target demo_21_l2_mega_cache"
+.PHONY : CMakeFiles/demo_21_l2_mega_cache.dir/codegen
+
+# clean rule for target.
+CMakeFiles/demo_21_l2_mega_cache.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_21_l2_mega_cache.dir/build.make CMakeFiles/demo_21_l2_mega_cache.dir/clean
+.PHONY : CMakeFiles/demo_21_l2_mega_cache.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/demo_22_bfloat16x2_packed.dir
+
+# All Build rule for target.
+CMakeFiles/demo_22_bfloat16x2_packed.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_22_bfloat16x2_packed.dir/build.make CMakeFiles/demo_22_bfloat16x2_packed.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_22_bfloat16x2_packed.dir/build.make CMakeFiles/demo_22_bfloat16x2_packed.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=25 "Built target demo_22_bfloat16x2_packed"
+.PHONY : CMakeFiles/demo_22_bfloat16x2_packed.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/demo_22_bfloat16x2_packed.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/demo_22_bfloat16x2_packed.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 0
+.PHONY : CMakeFiles/demo_22_bfloat16x2_packed.dir/rule
+
+# Convenience name for target.
+demo_22_bfloat16x2_packed: CMakeFiles/demo_22_bfloat16x2_packed.dir/rule
+.PHONY : demo_22_bfloat16x2_packed
+
+# codegen rule for target.
+CMakeFiles/demo_22_bfloat16x2_packed.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_22_bfloat16x2_packed.dir/build.make CMakeFiles/demo_22_bfloat16x2_packed.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=25 "Finished codegen for target demo_22_bfloat16x2_packed"
+.PHONY : CMakeFiles/demo_22_bfloat16x2_packed.dir/codegen
+
+# clean rule for target.
+CMakeFiles/demo_22_bfloat16x2_packed.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/demo_22_bfloat16x2_packed.dir/build.make CMakeFiles/demo_22_bfloat16x2_packed.dir/clean
+.PHONY : CMakeFiles/demo_22_bfloat16x2_packed.dir/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/cuda_demo.dir
 
 # All Build rule for target.
@@ -766,6 +871,9 @@ CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_16_stream_overlap.dir/all
 CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_17_texture_memory.dir/all
 CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_18_wmma_fusion.dir/all
 CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_19_tiled_wmma.dir/all
+CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_20_fp8_tensor_cores.dir/all
+CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_21_l2_mega_cache.dir/all
+CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_22_bfloat16x2_packed.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cuda_demo.dir/build.make CMakeFiles/cuda_demo.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/cuda_demo.dir/build.make CMakeFiles/cuda_demo.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/cuda/build/CMakeFiles --progress-num=1,2,3 "Built target cuda_demo"
@@ -773,7 +881,7 @@ CMakeFiles/cuda_demo.dir/all: CMakeFiles/demo_19_tiled_wmma.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/cuda_demo.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 22
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 25
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/cuda_demo.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/cuda/build/CMakeFiles 0
 .PHONY : CMakeFiles/cuda_demo.dir/rule

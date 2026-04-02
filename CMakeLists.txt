@@ -25,9 +25,9 @@ set(CMAKE_CUDA_STANDARD_REQUIRED ON)
 
 # ── GPU architecture ──────────────────────────────────────────────────────────
 # sm_86 = Ampere GA10x (RTX 3070 Ti, 3080, 3090 …).
-# Producing code for a single architecture avoids fat-binary bloat and makes
-# the compiled PTX/SASS directly inspectable with cuobjdump.
-set(CMAKE_CUDA_ARCHITECTURES 86)
+# Producing code for both architectures allows the same binary to run
+# optimally on the 3070 Ti and the 4090.
+set(CMAKE_CUDA_ARCHITECTURES "86;89")
 
 # ── Toolkit ───────────────────────────────────────────────────────────────────
 find_package(CUDAToolkit REQUIRED)
@@ -68,7 +68,10 @@ foreach(demo 01_device_properties
              16_stream_overlap
              17_texture_memory
              18_wmma_fusion
-             19_tiled_wmma)
+             19_tiled_wmma
+             20_fp8_tensor_cores
+             21_l2_mega_cache
+             22_bfloat16x2_packed)
     add_library(demo_${demo} OBJECT src/${demo}.cu)
     target_include_directories(demo_${demo} PUBLIC ${CMAKE_SOURCE_DIR}/include)
     set_target_properties(demo_${demo} PROPERTIES
@@ -97,6 +100,9 @@ add_executable(cuda_demo
     $<TARGET_OBJECTS:demo_17_texture_memory>
     $<TARGET_OBJECTS:demo_18_wmma_fusion>
     $<TARGET_OBJECTS:demo_19_tiled_wmma>
+    $<TARGET_OBJECTS:demo_20_fp8_tensor_cores>
+    $<TARGET_OBJECTS:demo_21_l2_mega_cache>
+    $<TARGET_OBJECTS:demo_22_bfloat16x2_packed>
 )
 
 target_include_directories(cuda_demo PRIVATE ${CMAKE_SOURCE_DIR}/include)

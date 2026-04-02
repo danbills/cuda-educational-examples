@@ -79,5 +79,8 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/demo_17_texture_memory.dir/DependInfo.cmake"
   "CMakeFiles/demo_18_wmma_fusion.dir/DependInfo.cmake"
   "CMakeFiles/demo_19_tiled_wmma.dir/DependInfo.cmake"
+  "CMakeFiles/demo_20_fp8_tensor_cores.dir/DependInfo.cmake"
+  "CMakeFiles/demo_21_l2_mega_cache.dir/DependInfo.cmake"
+  "CMakeFiles/demo_22_bfloat16x2_packed.dir/DependInfo.cmake"
   "CMakeFiles/cuda_demo.dir/DependInfo.cmake"
   )

@@ -237,4 +237,14 @@ CMakeFiles/demo_14_cuda_graphs.dir/src/14_cuda_graphs.cu.o : /home/dan/cuda/src/
     /usr/include/bits/stdint-least.h \
     /usr/include/c++/15.2.1/ctime \
     /usr/include/c++/15.2.1/bits/parse_numbers.h \
-    /home/dan/cuda/include/cuda_demo_utils.cuh
+    /home/dan/cuda/include/cuda_demo_utils.cuh \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cublas_v2.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cublas_api.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuComplex.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuda_fp16.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/nv/target \
+    /opt/cuda/bin/../targets/x86_64-linux/include/nv/detail/__target_macros \
+    /opt/cuda/bin/../targets/x86_64-linux/include/nv/detail/__preprocessor \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuda_fp16.hpp \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuda_bf16.h \
+    /opt/cuda/bin/../targets/x86_64-linux/include/cuda_bf16.hpp

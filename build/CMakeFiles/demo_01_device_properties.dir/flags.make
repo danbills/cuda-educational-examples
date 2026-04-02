@@ -6,5 +6,5 @@ CUDA_DEFINES =
 
 CUDA_INCLUDES = --options-file CMakeFiles/demo_01_device_properties.dir/includes_CUDA.rsp
 
-CUDA_FLAGS = -std=c++17 "--generate-code=arch=compute_86,code=[compute_86,sm_86]" -lineinfo --extended-lambda
+CUDA_FLAGS = -std=c++17 "--generate-code=arch=compute_86,code=[compute_86,sm_86]" "--generate-code=arch=compute_89,code=[compute_89,sm_89]" -lineinfo --extended-lambda
 

@@ -226,4 +226,19 @@ CMakeFiles/cuda_demo.dir/src/main.cu.o : /home/dan/cuda/src/main.cu \
     /usr/include/c++/15.2.1/utility \
     /usr/include/c++/15.2.1/bits/stl_relops.h \
     /usr/include/c++/15.2.1/cstdio \
-    /home/dan/cuda/include/cuda_demo_utils.cuh
+    /home/dan/cuda/include/cuda_demo_utils.cuh \
+    /opt/cuda/targets/x86_64-linux/include/cublas_v2.h \
+    /opt/cuda/targets/x86_64-linux/include/cublas_api.h \
+    /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include/stdint.h \
+    /usr/include/stdint.h \
+    /usr/include/bits/wchar.h \
+    /usr/include/bits/stdint-uintn.h \
+    /usr/include/bits/stdint-least.h \
+    /opt/cuda/targets/x86_64-linux/include/cuComplex.h \
+    /opt/cuda/targets/x86_64-linux/include/cuda_fp16.h \
+    /opt/cuda/targets/x86_64-linux/include/nv/target \
+    /opt/cuda/targets/x86_64-linux/include/nv/detail/__target_macros \
+    /opt/cuda/targets/x86_64-linux/include/nv/detail/__preprocessor \
+    /opt/cuda/targets/x86_64-linux/include/cuda_fp16.hpp \
+    /opt/cuda/targets/x86_64-linux/include/cuda_bf16.h \
+    /opt/cuda/targets/x86_64-linux/include/cuda_bf16.hpp
